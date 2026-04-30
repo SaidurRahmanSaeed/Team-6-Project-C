@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@layer base {
+  button, a, [role="button"] {
+    cursor: pointer;
+  }
+}
+
+@keyframes scan {
+  0%   { top: 0; }
+  50%  { top: calc(100% - 2px); }
+  100% { top: 0; }
+}
+
+@layer utilities {
+  .animate-\[scan_2s_linear_infinite\] {
+    animation: scan 2s linear infinite;
+  }
+}

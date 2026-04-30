@@ -1,0 +1,4 @@
+project_id = "event-management-app"
+
+[auth]
+site_url = "http://localhost:5173"
